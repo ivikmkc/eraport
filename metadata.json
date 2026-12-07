@@ -1,0 +1,6 @@
+{
+  "name": "e-Rapor Online",
+  "description": "Konfigurator tunnel HTTPS, generator skrip .BAT/.SH, uji koneksi publik, QR code akses guru, dan perbaikan konfigurasi server e-Rapor lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
